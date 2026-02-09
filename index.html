@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrum Leren - Jouw Game Plan! 🚀</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🎯 Level Up Je Skills</div>
+            <h1 class="hero-title">
+                <span class="title-emoji">🚀</span>
+                Scrum Masterclass
+                <span class="title-accent">voor beginners</span>
+            </h1>
+            <p class="hero-subtitle">
+                Leer hoe teams samen complexe projecten tackelen - in kleine stapjes, met feedback en verbetering!
+            </p>
+            <button class="btn-start" id="startBtn">Start Je Journey 🎮</button>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <span class="emoji">👥</span>
+                <span>Teamwork</span>
+            </div>
+            <div class="floating-card card-2">
+                <span class="emoji">⚡</span>
+                <span>Sprints</span>
+            </div>
+            <div class="floating-card card-3">
+                <span class="emoji">🎯</span>
+                <span>Goals</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" id="mainContent">
+        
+        <!-- Intro Section -->
+        <section class="section" id="introSection">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>Wat is Scrum eigenlijk? 🤔</h2>
+            </div>
+            
+            <div class="content-card main-card">
+                <div class="card-icon">💡</div>
+                <div class="card-content">
+                    <h3>Scrum in simpele taal</h3>
+                    <p>Stel je voor: je moet met je team een mega-project maken. In plaats van maanden te plannen en dan pas te starten, pak je het anders aan:</p>
+                    <ul class="feature-list">
+                        <li>
+                            <span class="list-icon">🎯</span>
+                            <div>
+                                <strong>Klein beginnen:</strong>
+                                <span>Breek het project op in kleine stukjes</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="list-icon">⚡</span>
+                            <div>
+                                <strong>Snel werken:</strong>
+                                <span>Maak in korte sprints (1-4 weken) iets werkends</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="list-icon">🔄</span>
+                            <div>
+                                <strong>Continu leren:</strong>
+                                <span>Kijk wat werkt, pas aan, en verbeter</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="list-icon">💬</span>
+                            <div>
+                                <strong>Dagelijks checken:</strong>
+                                <span>Korte stand-ups met het team</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span class="info-icon">📚</span>
+                <p><strong>Fun fact:</strong> De naam "Scrum" komt van rugby! Net zoals rugby-spelers in een scrum samenwerken om de bal te veroveren, werken Scrum-teams nauw samen om hun doel te bereiken.</p>
+            </div>
+        </section>
+
+        <!-- Pillars Section -->
+        <section class="section" id="pillarsSection">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>De 3 Pilaren van Scrum 🏛️</h2>
+            </div>
+
+            <div class="content-card main-card">
+                <div class="card-icon">🏛️</div>
+                <div class="card-content">
+                    <h3>De Basis van Scrum</h3>
+                    <p>Scrum is gebaseerd op 3 belangrijke pilaren. Denk aan het als de fundering van een stevig huis - zonder deze pilaren stort alles in!</p>
+                </div>
+            </div>
+
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon transparency">🔍</div>
+                    <h3>Transparency (Transparantie)</h3>
+                    <p class="pillar-tag">Wees Open & Eerlijk</p>
+                    <p>Iedereen moet kunnen zien wat er gebeurt. Geen geheimen, geen verstoppertje spelen met problemen!</p>
+                    <div class="pillar-examples">
+                        <strong>In de praktijk:</strong>
+                        <ul>
+                            <li>• Backlog is voor iedereen zichtbaar</li>
+                            <li>• Daily stand-ups zijn openlijk</li>
+                            <li>• Voortgang is duidelijk voor het hele team</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="pillar-card">
+                    <div class="pillar-icon inspection">🔎</div>
+                    <h3>Inspection (Inspecteren)</h3>
+                    <p class="pillar-tag">Check Je Werk</p>
+                    <p>Regelmatig checken hoe het gaat. Niet wachten tot het einde, maar continu kijken of je nog op de goede weg bent.</p>
+                    <div class="pillar-examples">
+                        <strong>In de praktijk:</strong>
+                        <ul>
+                            <li>• Daily Scrum: dagelijkse check-in</li>
+                            <li>• Sprint Review: laat je werk zien</li>
+                            <li>• Testen tijdens het bouwen</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="pillar-card">
+                    <div class="pillar-icon adaptation">⚡</div>
+                    <h3>Adaptation (Aanpassen)</h3>
+                    <p class="pillar-tag">Verbeter & Pivot</p>
+                    <p>Als iets niet werkt, pas het aan! Blijf niet vastzitten aan een slecht plan. Flexibiliteit is key!</p>
+                    <div class="pillar-examples">
+                        <strong>In de praktijk:</strong>
+                        <ul>
+                            <li>• Retrospective: bedenk verbeteringen</li>
+                            <li>• Backlog wordt aangepast op basis van feedback</li>
+                            <li>• Team past werkwijze aan als nodig</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span class="info-icon">💡</span>
+                <p><strong>Onthoud dit:</strong> Deze 3 pilaren werken samen! Je moet transparant zijn om goed te kunnen inspecteren, en je moet inspecteren om te weten waar je moet aanpassen. Het is een cyclus! 🔄</p>
+            </div>
+        </section>
+
+        <!-- Team Roles Section -->
+        <section class="section" id="rolesSection">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>Het Scrum Team 👥</h2>
+            </div>
+
+            <div class="roles-grid">
+                <div class="role-card">
+                    <div class="role-icon product-owner">👔</div>
+                    <h3>Product Owner</h3>
+                    <p class="role-tag">De Visionary</p>
+                    <p>Bepaalt WAT er gemaakt moet worden. Beheert de wenslijst (backlog) en zorgt dat het team aan de belangrijkste dingen werkt.</p>
+                    <div class="role-tasks">
+                        <span>✓ Bepaalt prioriteiten</span>
+                        <span>✓ Praat met stakeholders</span>
+                        <span>✓ Checkt of alles waarde oplevert</span>
+                    </div>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-icon scrum-master">🎓</div>
+                    <h3>Scrum Master</h3>
+                    <p class="role-tag">De Coach</p>
+                    <p>Zorgt dat iedereen de Scrum-regels begrijpt en toepast. Helpt het team beter te werken en ruimt obstakels op.</p>
+                    <div class="role-tasks">
+                        <span>✓ Coach het team</span>
+                        <span>✓ Lost blokkades op</span>
+                        <span>✓ Bewaakt het proces</span>
+                    </div>
+                </div>
+
+                <div class="role-card">
+                    <div class="role-icon developers">👨‍💻</div>
+                    <h3>Developers</h3>
+                    <p class="role-tag">De Builders</p>
+                    <p>Het team dat het werk daadwerkelijk doet. Zelf-organiserend: ze bepalen zelf HOE ze dingen maken.</p>
+                    <div class="role-tasks">
+                        <span>✓ Bouwen het product</span>
+                        <span>✓ Testen hun werk</span>
+                        <span>✓ Werken samen</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sprint Section -->
+        <section class="section" id="sprintSection">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>De Sprint Cyclus 🔄</h2>
+            </div>
+
+            <div class="sprint-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot">1</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">📋</div>
+                        <h4>Sprint Planning</h4>
+                        <p>Team kiest wat ze deze sprint gaan maken. Max 8 uur voor een sprint van 1 maand.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">2</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">☀️</div>
+                        <h4>Daily Scrum</h4>
+                        <p>Elke dag 15 min stand-up: Wat deed ik? Wat ga ik doen? Waar loop ik tegenaan?</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">3</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">🏃</div>
+                        <h4>Sprint Werk</h4>
+                        <p>Team werkt aan de taken. Niemand mag het doel van de sprint veranderen!</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">4</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">🎁</div>
+                        <h4>Sprint Review</h4>
+                        <p>Team laat zien wat ze gemaakt hebben. Stakeholders geven feedback. Max 4 uur.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">5</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">💭</div>
+                        <h4>Sprint Retrospective</h4>
+                        <p>Team reflecteert: Wat ging goed? Wat kan beter? Wat gaan we veranderen? Max 3 uur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artifacts Section -->
+        <section class="section" id="artifactsSection">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>Scrum Artifacts (De Tools) 🛠️</h2>
+            </div>
+
+            <div class="artifacts-grid">
+                <div class="artifact-card">
+                    <div class="artifact-header">
+                        <span class="artifact-emoji">📝</span>
+                        <h3>Product Backlog</h3>
+                    </div>
+                    <p>De ultieme to-do lijst! Alle features, bugs en ideeën staan hier. Product Owner houdt dit up-to-date en bepaalt de volgorde.</p>
+                    <div class="artifact-example">
+                        <strong>Voorbeeld:</strong>
+                        <ul>
+                            <li>1. Login systeem bouwen</li>
+                            <li>2. Dashboard design</li>
+                            <li>3. Notificaties toevoegen</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="artifact-card">
+                    <div class="artifact-header">
+                        <span class="artifact-emoji">🎯</span>
+                        <h3>Sprint Backlog</h3>
+                    </div>
+                    <p>De taken voor DEZE sprint. Het team pakt items van de Product Backlog en plant ze voor de komende sprint.</p>
+                    <div class="artifact-example">
+                        <strong>Deze Sprint:</strong>
+                        <ul>
+                            <li>✓ Login form maken</li>
+                            <li>✓ Database koppelen</li>
+                            <li>◯ Wachtwoord reset</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="artifact-card">
+                    <div class="artifact-header">
+                        <span class="artifact-emoji">✨</span>
+                        <h3>Increment</h3>
+                    </div>
+                    <p>Het werkende product na elke sprint! Dit moet direct bruikbaar zijn en voldoen aan de "Definition of Done".</p>
+                    <div class="artifact-example">
+                        <strong>Checklist:</strong>
+                        <ul>
+                            <li>✓ Code geschreven</li>
+                            <li>✓ Getest</li>
+                            <li>✓ Documentatie</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- User Stories & Techniques Section -->
+        <section class="section" id="techniquesSection">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2>Belangrijke Scrum Technieken 🎯</h2>
+            </div>
+
+            <!-- User Stories -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <span class="technique-emoji">📝</span>
+                    <h3>User Stories</h3>
+                </div>
+                <p class="technique-description">Een User Story is een korte, simpele beschrijving van een functie vanuit het perspectief van de gebruiker. Het is geen technische spec, maar een gespreksstarter!</p>
+                
+                <div class="technique-content">
+                    <div class="technique-format">
+                        <h4>Format van een User Story:</h4>
+                        <div class="story-template">
+                            <p><strong>Als een</strong> <span class="highlight">[type gebruiker]</span></p>
+                            <p><strong>Wil ik</strong> <span class="highlight">[een actie/functie]</span></p>
+                            <p><strong>Zodat</strong> <span class="highlight">[doel/reden]</span></p>
+                        </div>
+                    </div>
+                    
+                    <div class="technique-examples">
+                        <h4>💡 Voorbeelden:</h4>
+                        <div class="story-example">
+                            <p><strong>Als een</strong> online shopper</p>
+                            <p><strong>Wil ik</strong> producten kunnen toevoegen aan mijn winkelwagen</p>
+                            <p><strong>Zodat</strong> ik meerdere items in één keer kan kopen</p>
+                        </div>
+                        <div class="story-example">
+                            <p><strong>Als een</strong> student</p>
+                            <p><strong>Wil ik</strong> mijn cijfers kunnen inzien via een app</p>
+                            <p><strong>Zodat</strong> ik altijd en overal mijn voortgang kan checken</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box" style="margin-top: 1.5rem;">
+                    <span class="info-icon">💭</span>
+                    <p><strong>Waarom User Stories?</strong> Ze houden de focus op de gebruiker, zijn makkelijk te begrijpen voor iedereen (ook niet-techies), en starten gesprekken over wat écht belangrijk is!</p>
+                </div>
+            </div>
+
+            <!-- Definition of Done (DoD) -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <span class="technique-emoji">✅</span>
+                    <h3>Definition of Done (DoD)</h3>
+                </div>
+                <p class="technique-description">De DoD is een checklist die bepaalt wanneer iets ECHT klaar is. Geen "bijna klaar" of "90% af" - het is done of het is niet done!</p>
+                
+                <div class="dod-grid">
+                    <div class="dod-card">
+                        <h4>📋 Typische DoD Checklist:</h4>
+                        <ul class="checklist">
+                            <li>✓ Code is geschreven</li>
+                            <li>✓ Unit tests zijn gemaakt en slagen</li>
+                            <li>✓ Code review is gedaan</li>
+                            <li>✓ Documentatie is bijgewerkt</li>
+                            <li>✓ Feature is getest door QA</li>
+                            <li>✓ Geen kritieke bugs</li>
+                            <li>✓ Geaccepteerd door Product Owner</li>
+                            <li>✓ Klaar voor deployment</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dod-importance">
+                        <h4>🎯 Waarom is DoD belangrijk?</h4>
+                        <ul class="importance-list">
+                            <li>
+                                <span class="importance-icon">🎪</span>
+                                <div>
+                                    <strong>Geen verrassingen</strong>
+                                    <span>Iedereen weet wat "klaar" betekent</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="importance-icon">🔒</span>
+                                <div>
+                                    <strong>Kwaliteit geborgd</strong>
+                                    <span>Werk voldoet altijd aan standaarden</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="importance-icon">🚀</span>
+                                <div>
+                                    <strong>Deployment ready</strong>
+                                    <span>Elk Increment kan live gaan</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="importance-icon">🤝</span>
+                                <div>
+                                    <strong>Team alignment</strong>
+                                    <span>Geen discussie over "klaar"</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Definition of Ready (DoR) -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <span class="technique-emoji">🎬</span>
+                    <h3>Definition of Ready (DoR)</h3>
+                </div>
+                <p class="technique-description">De DoR bepaalt wanneer een User Story klaar is om opgepakt te worden in een Sprint. Het is als een "start checklist" - alles moet ready zijn voordat je begint!</p>
+                
+                <div class="dor-content">
+                    <div class="dor-checklist">
+                        <h4>✨ Is een Story Ready?</h4>
+                        <div class="ready-items">
+                            <div class="ready-item">
+                                <span class="ready-icon">📖</span>
+                                <div>
+                                    <strong>Duidelijk beschreven</strong>
+                                    <p>User Story is compleet en begrijpelijk</p>
+                                </div>
+                            </div>
+                            <div class="ready-item">
+                                <span class="ready-icon">✅</span>
+                                <div>
+                                    <strong>Acceptance criteria</strong>
+                                    <p>Het is duidelijk wanneer het "af" is</p>
+                                </div>
+                            </div>
+                            <div class="ready-item">
+                                <span class="ready-icon">🎯</span>
+                                <div>
+                                    <strong>Klein genoeg</strong>
+                                    <p>Kan binnen 1 Sprint afgemaakt worden</p>
+                                </div>
+                            </div>
+                            <div class="ready-item">
+                                <span class="ready-icon">💎</span>
+                                <div>
+                                    <strong>Waarde is duidelijk</strong>
+                                    <p>Team begrijpt waarom dit belangrijk is</p>
+                                </div>
+                            </div>
+                            <div class="ready-item">
+                                <span class="ready-icon">🔗</span>
+                                <div>
+                                    <strong>Dependencies bekend</strong>
+                                    <p>Wat is er nodig? Welke blokkades?</p>
+                                </div>
+                            </div>
+                            <div class="ready-item">
+                                <span class="ready-icon">📏</span>
+                                <div>
+                                    <strong>Geschat</strong>
+                                    <p>Team heeft inschatting gemaakt</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="dor-vs-dod">
+                        <h4>🔄 DoR vs DoD</h4>
+                        <div class="comparison">
+                            <div class="comparison-item">
+                                <span class="comparison-label dor-label">DoR</span>
+                                <p>Checklist VOOR je begint</p>
+                                <span class="comparison-emoji">🎬</span>
+                            </div>
+                            <div class="comparison-arrow">→</div>
+                            <div class="comparison-item">
+                                <span class="comparison-label dod-label">DoD</span>
+                                <p>Checklist ALS je klaar bent</p>
+                                <span class="comparison-emoji">🏁</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MoSCoW Prioritization -->
+            <div class="technique-card">
+                <div class="technique-header">
+                    <span class="technique-emoji">🎯</span>
+                    <h3>MoSCoW Prioritering</h3>
+                </div>
+                <p class="technique-description">MoSCoW is een methode om te bepalen wat belangrijk is. Het helpt het team om focus te houden op wat echt moet gebeuren!</p>
+                
+                <div class="moscow-grid">
+                    <div class="moscow-card must">
+                        <div class="moscow-icon">🔴</div>
+                        <h4>Must Have</h4>
+                        <p class="moscow-tag">Non-negotiable</p>
+                        <p>Dit MOET in het product, zonder deze features werkt het niet. Topprioriteit!</p>
+                        <div class="moscow-example">
+                            <strong>Voorbeeld:</strong>
+                            <p>Login functie voor een beveiligde app</p>
+                        </div>
+                    </div>
+
+                    <div class="moscow-card should">
+                        <div class="moscow-icon">🟠</div>
+                        <h4>Should Have</h4>
+                        <p class="moscow-tag">Belangrijk</p>
+                        <p>Zeer belangrijk, maar niet kritiek. Als het even niet kan, kunnen we het later toevoegen.</p>
+                        <div class="moscow-example">
+                            <strong>Voorbeeld:</strong>
+                            <p>Wachtwoord reset functie</p>
+                        </div>
+                    </div>
+
+                    <div class="moscow-card could">
+                        <div class="moscow-icon">🟡</div>
+                        <h4>Could Have</h4>
+                        <p class="moscow-tag">Nice to have</p>
+                        <p>Zou mooi zijn om te hebben, maar niet essentieel. Doen we als er tijd over is!</p>
+                        <div class="moscow-example">
+                            <strong>Voorbeeld:</strong>
+                            <p>Dark mode optie</p>
+                        </div>
+                    </div>
+
+                    <div class="moscow-card wont">
+                        <div class="moscow-icon">⚪</div>
+                        <h4>Won't Have</h4>
+                        <p class="moscow-tag">Later</p>
+                        <p>Niet nu! We doen dit NIET in deze Sprint/release. Misschien later wel.</p>
+                        <div class="moscow-example">
+                            <strong>Voorbeeld:</strong>
+                            <p>Integratie met social media</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box" style="margin-top: 1.5rem;">
+                    <span class="info-icon">💡</span>
+                    <p><strong>Pro tip:</strong> In een Sprint Planning gebruik je MoSCoW om te bepalen wat in de Sprint komt. De "Must Haves" gaan eerst, en dan kijk je hoeveel "Should Haves" je kunt fixen!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="section" id="valuesSection">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2>De 5 Scrum Values 💎</h2>
+            </div>
+
+            <div class="values-container">
+                <div class="value-card">
+                    <div class="value-icon">🏋️</div>
+                    <h3>Commitment</h3>
+                    <p>Het team is toegewijd aan hun doel en committeert zich aan elkaar.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🦁</div>
+                    <h3>Courage</h3>
+                    <p>Durf om moeilijke problemen aan te pakken en het juiste te doen.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🔍</div>
+                    <h3>Focus</h3>
+                    <p>Concentreer je op de Sprint Goal en het belangrijkste werk.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Openness</h3>
+                    <p>Wees open over het werk, de voortgang en uitdagingen.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">👊</div>
+                    <h3>Respect</h3>
+                    <p>Respecteer elkaar als capabele, onafhankelijke mensen.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section class="section quiz-section" id="quizSection">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2>Test Je Kennis! 🎯</h2>
+            </div>
+
+            <div class="quiz-container">
+                <div class="score-display" id="scoreDisplay">
+                    <div class="score-item">
+                        <span class="score-label">Score</span>
+                        <span class="score-value" id="currentScore">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">Vraag</span>
+                        <span class="score-value"><span id="questionNumber">1</span>/<span id="totalQuestions">10</span></span>
+                    </div>
+                </div>
+
+                <div class="quiz-card" id="quizCard">
+                    <div class="quiz-question" id="quizQuestion"></div>
+                    <div class="quiz-options" id="quizOptions"></div>
+                    <button class="btn-next" id="nextBtn" style="display: none;">Volgende Vraag →</button>
+                </div>
+
+                <div class="quiz-result" id="quizResult" style="display: none;">
+                    <div class="result-icon" id="resultIcon"></div>
+                    <h3 id="resultTitle"></h3>
+                    <p id="resultMessage"></p>
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span class="stat-value" id="finalScore"></span>
+                            <span class="stat-label">van de 10 goed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="finalPercentage"></span>
+                            <span class="stat-label">percentage</span>
+                        </div>
+                    </div>
+                    <button class="btn-restart" id="restartBtn">Nog een keer! 🔄</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section class="section" id="resourcesSection">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2>Meer Leren? 📚</h2>
+            </div>
+
+            <div class="resources-grid">
+                <a href="https://www.scrum.org/resources/scrum-guide" target="_blank" class="resource-card">
+                    <div class="resource-icon">📖</div>
+                    <h3>De Scrum Guide</h3>
+                    <p>De officiële Scrum handleiding - de bible!</p>
+                    <span class="resource-link">Lees meer →</span>
+                </a>
+
+                <a href="https://www.scrum.org/open-assessments/scrum-open" target="_blank" class="resource-card">
+                    <div class="resource-icon">🎓</div>
+                    <h3>Scrum Open Assessment</h3>
+                    <p>Gratis oefentoets van Scrum.org (30 vragen)</p>
+                    <span class="resource-link">Start toets →</span>
+                </a>
+
+                <a href="https://www.scrum.org/resources/what-scrum-module" target="_blank" class="resource-card">
+                    <div class="resource-icon">🎬</div>
+                    <h3>Video Series</h3>
+                    <p>Korte Scrum Tapas videos over elk onderdeel</p>
+                    <span class="resource-link">Watch now →</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>🚀 Gemaakt voor MBO studenten die Scrum willen leren</p>
+            <p class="footer-note">Gebaseerd op de officiële Scrum Guide van Scrum.org</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
